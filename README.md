@@ -2,7 +2,7 @@
 
 > *We don't automate for the sake of automation. We automate what's slowing you down.*
 
-🏢 **[NeolithAI Agency](https://neolithai.netlify.app)** — boutique AI automation for small businesses across EU & UK
+🏢 **[NeolithAI Agency](https://neolithai.agency)** — AI automation for small businesses across Europe · based in Kraków, Poland
 
 ---
 
@@ -14,46 +14,54 @@ PhD archaeologist turned AI Automation Engineer.
 
 The parallel is exact: an archaeologist doesn't just dig — they reconstruct hidden systems from fragments. AI automation is the same discipline: map the process, find the gaps, build the structure that runs itself.
 
-**n8n Verified Creator** · 5 production AI systems · EU & UK markets
+**n8n Verified Creator** · 7 AI automation systems · 2 measured against errors planted in advance
 
 ---
 
-## 🏢 NeolithAI Agency
+## 🏢 How to work with us
 
-Custom AI automation for small businesses — from customer service to internal operations.
+| Service | Price |
+|---------|-------|
+| Supplier invoice check — pilot on one month of your invoices | **free** for the first 3 companies |
+| Process diagnostics — one process reviewed: process map, 3 automation candidates, hours-saved estimate | €200 |
+| Implementation — priced per scope after the diagnostics | from €400 |
 
-| Service | Starting price |
-|---------|----------------|
-| Starter — ready-made AI product, setup & config | from €800 |
-| Professional — custom AI agent, 1-2 workflows | from €2,000 |
-| Advanced — multi-agent system + dashboard | from €5,000 |
-| Basic Care retainer — monitoring & support | from €200/mo |
-| Pro Care retainer — development & growth | from €500/mo |
+You know the exact figure before anything starts. Details: **[neolithai.agency/services](https://neolithai.agency/services.html)**
 
-🎯 **[Book a free 30-min consultation](mailto:neolith2018ai@gmail.com?subject=Free%20Consultation%20Request)**
+🎯 **[Book a free 30-min call](https://calendly.com/neolith2018ai/30min)**
 
 ---
 
-## 🚀 Production Portfolio
+## 🚀 Portfolio
+
+### Measured systems
+
+| Project | What it does | Result | Stack |
+|---------|-------------|--------|-------|
+| [Osprey Document Bench](https://github.com/Evgeniy1970-ai/osprey-document-bench) | Audits per-person document folders in Google Drive: missing, expired, expiring, misfiled | **219 / 220** planted problems found | Python · OpenAI · Google Drive · Sheets |
+| [Kestrel Invoice Bench](https://github.com/Evgeniy1970-ai/kestrel-invoice-bench) | Checks supplier invoices against the price list and deliveries | **94 / 98** planted defects found and named | Python · Postgres · OpenAI · n8n |
+
+### Other builds
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
-| [AI Content Master](https://github.com/Evgeniy1970-ai/ai-content-scout) | 9× content units per prompt — 3 languages × 3 formats + AI image | n8n · GPT-4o · DALL-E 3 · Telegram |
-| [Restaurant AI Suite](https://github.com/Evgeniy1970-ai/restaurant-ai-suite) | 7 AI agents — reviews, reservations, menu, inventory, food photos, analysis, voice order | n8n · GPT-4o · DALL-E 3 · Supabase |
-| [CV Screening Agent](https://github.com/Evgeniy1970-ai/CV-Screening-Agent) | 10× faster candidate shortlisting — 3-workflow AI scoring system | n8n · GPT-4o · Google Sheets |
 | [BFS Suite — Big For Small](https://github.com/Evgeniy1970-ai/bfs-suite) | 3-agent RAG platform — Legal, HR & Support with live dashboard | n8n · Claude API · Supabase · pgvector |
-| [AI Lead Gen Agent](https://github.com/Evgeniy1970-ai/AI-Lead-Gen-Production-Full-Workflow_production) | Fully autonomous B2B outreach — discovery to follow-up | n8n · GPT-4o · Google Maps · Gmail |
+| [Restaurant AI Suite](https://github.com/Evgeniy1970-ai/restaurant-ai-suite) | 7 AI agents — reviews, reservations, menu, inventory, food photos, analysis, voice order | n8n · GPT-4o · DALL-E 3 · Supabase |
+| [AI Lead Gen Agent](https://github.com/Evgeniy1970-ai/AI-Lead-Gen-Production-Full-Workflow_production) | B2B outreach — discovery to follow-up | n8n · GPT-4o · Google Maps · Gmail |
+| [AI Content Master](https://github.com/Evgeniy1970-ai/ai-content-scout) | 9× content units per prompt — 3 languages × 3 formats + AI image | n8n · GPT-4o · DALL-E 3 · Telegram |
+| [CV Screening Agent](https://github.com/Evgeniy1970-ai/CV-Screening-Agent) | 10× faster candidate shortlisting — 3-workflow AI scoring system | n8n · GPT-4o · Google Sheets |
+
+All case studies: **[neolithai.agency/cases](https://neolithai.agency/cases.html)** · Articles: **[neolithai.agency/blog](https://neolithai.agency/blog.html)**
 
 ---
 
 ## 🛠️ Tech Stack
 
 **Orchestration:** n8n (Verified Creator)  
-**AI/LLM:** Claude API · GPT-4o · DALL-E 3  
-**Database:** Supabase · PostgreSQL · pgvector (RAG)  
-**Integrations:** Telegram Bot API · Gmail · Google Sheets · Google Maps API · Serper  
+**AI/LLM:** Claude API · OpenAI (GPT-4o) · DALL-E 3  
+**Data:** Python · PostgreSQL · Supabase · pgvector (RAG)  
+**Integrations:** Google Drive · Google Sheets · Gmail · Telegram Bot API · Google Maps API · Serper  
 **Deployment:** Netlify · GitHub  
-**Languages:** JavaScript · Python · JSON  
 
 ---
 
@@ -61,12 +69,13 @@ Custom AI automation for small businesses — from customer service to internal 
 
 | | |
 |--|--|
-| 🌐 Website | [neolithai.netlify.app](https://neolithai.netlify.app) |
-| 📧 Email | [neolith2018ai@gmail.com](mailto:neolith2018ai@gmail.com) |
-| 💼 LinkedIn | [Yevhenii Nohin](https://www.linkedin.com/in/yevhenii-nohin-06b403347/) |
-| 🔧 Upwork | [NeolithAI — AI Automation](https://www.upwork.com/freelancers/~013cd102dcb30a209f) |
+| 🌐 Website | [neolithai.agency](https://neolithai.agency) |
+| 📧 Email | [yevhenii.nohin@neolithai.agency](mailto:yevhenii.nohin@neolithai.agency) |
+| 💼 LinkedIn | [Yevhenii Nohin](https://www.linkedin.com/in/yevhenii-n-06b403347/) · [NeolithAI Agency](https://www.linkedin.com/company/neolithai-agency/) |
+| 🔧 n8n | [Creator profile & templates](https://n8n.io/creators/neolith2018/) |
+| 💼 Upwork | [NeolithAI — AI Automation](https://www.upwork.com/freelancers/~013cd102dcb30a209f) |
 | ✈️ Telegram | [@evgeniy1970_70](https://t.me/evgeniy1970_70) |
 
 ---
 
-*EN · RU · UA · PL · ES — serving clients across Europe & UK*
+*Working in English and Polish · serving clients across Europe*
